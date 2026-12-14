@@ -1,5 +1,4 @@
 const fs = require('fs');
-const path = require('path')
 
 const maps = {
   'dapanji': '大盘鸡',
@@ -13,6 +12,7 @@ const maps = {
   'guobaroupian': '锅巴肉片',
   'jiangniurou': '酱牛肉',
   'chayedan': '茶叶蛋',
+  'dahuicai': '大烩菜',
 }
 
 const data = fs.readdirSync('./docs/menu')
